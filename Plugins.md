@@ -1,5 +1,3 @@
-# Plugins
-
 Plugins are Python modules
 that are loaded in the main task
 before networks are initialized.
